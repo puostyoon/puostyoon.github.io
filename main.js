@@ -141,8 +141,10 @@ function prepareSlider(box) {
   const render = () => {
     const value = Number(range.value);
     box.style.setProperty('--split', value + '%');
-    $('.left',box).hidden = value < 100 * 128 / box.offsetWidth;
-    $('.right',box).hidden = value > 100 - 100 * 84 / box.offsetWidth;
+    const width = box.offsetWidth;
+    const leftSpace = width < 300 ? 112 : 128;
+    $('.left',box).hidden = width * value / 100 < leftSpace;
+    $('.right',box).hidden = width * (100 - value) / 100 < 84;
     range.setAttribute('aria-valuetext',value + '% broadband, ' + (100 - value) + '% proposed metalens');
   };
   range.oninput = render;
