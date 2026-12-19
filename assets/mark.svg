@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 46" fill="none">
+  <defs>
+    <linearGradient id="optics" x1="3" y1="5" x2="48" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e2feff"/><stop offset=".34" stop-color="#72e2ff"/><stop offset=".62" stop-color="#629fff"/><stop offset="1" stop-color="#e6aaff"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#optics)" stroke-width="1.75">
+    <ellipse cx="26" cy="23" rx="23.6" ry="10.4" transform="rotate(-54 26 23)"/>
+    <ellipse cx="26" cy="23" rx="23.6" ry="10.4" transform="rotate(-36 26 23)"/>
+    <ellipse cx="26" cy="23" rx="23.6" ry="10.4" transform="rotate(-18 26 23)"/>
+    <ellipse cx="26" cy="23" rx="23.6" ry="10.4"/>
+    <ellipse cx="26" cy="23" rx="23.6" ry="10.4" transform="rotate(18 26 23)"/>
+  </g>
+</svg>
