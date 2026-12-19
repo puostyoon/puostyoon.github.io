@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#040918">
+  <title>Seungwoo Yoon (윤승우) · Meta-optics &amp; Computational Imaging at POSTECH</title>
+  <meta name="description" content="Seungwoo Yoon is an M.S.–Ph.D. student at POSTECH working on the inverse design of metasurfaces, computational cameras and displays. Explore research, publications and open-source software.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Seungwoo Yoon · POSTECH">
+  <meta property="og:description" content="Meta-optics, computational imaging and displays. Research, publications and open-source projects.">
+  <meta property="og:image" content="https://puostyoon.github.io/assets/hero.webp">
+  <meta property="og:url" content="https://puostyoon.github.io/">
+  <link rel="canonical" href="https://puostyoon.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="publications.js" defer></script>
+  <script src="main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Seungwoo Yoon",
+    "alternateName": "윤승우",
+    "url": "https://puostyoon.github.io/",
+    "image": "https://puostyoon.github.io/assets/seungwoo.webp",
+    "affiliation": {"@type":"CollegeOrUniversity","name":"Pohang University of Science and Technology","alternateName":"POSTECH"},
+    "knowsAbout": ["Computational imaging", "Meta-optics", "Inverse design"],
+    "sameAs": ["https://scholar.google.com/citations?user=KdoXLz0AAAAJ", "https://github.com/puostyoon", "https://www.linkedin.com/in/seungwoo-yoon-a75a8530b/"]
+  }
+  </script>
+</head>
+<body id="about">
+  <a class="skip" href="#research">Skip to research</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" fill="none">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.6 1.6 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M6 2.25h8l5.5 5.5V20A1.75 1.75 0 0 1 18 21.75H6A1.75 1.75 0 0 1 4.5 20V4A1.75 1.75 0 0 1 6 2.25Z"/><path d="M13.5 2.5V8h5.75M8.5 12h7m-7 4h5"/></symbol>
+    <symbol id="scholar" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1 0 10.5l4.7 3.9a7.5 7.5 0 0 1 14.6 0l4.7-3.9z"/><circle cx="12" cy="16" r="6.4" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .45a11.85 11.85 0 0 0-3.75 23.09c.6.11.81-.26.81-.57v-2.21c-3.31.72-4-1.41-4-1.41-.54-1.37-1.32-1.73-1.32-1.73-1.08-.74.08-.73.08-.73 1.2.09 1.82 1.23 1.82 1.23 1.07 1.83 2.8 1.3 3.49 1 .11-.77.42-1.3.76-1.6-2.64-.3-5.42-1.32-5.42-5.89 0-1.3.46-2.37 1.23-3.21-.12-.3-.53-1.51.12-3.16 0 0 1-.32 3.27 1.22a11.2 11.2 0 0 1 5.95 0c2.27-1.54 3.27-1.22 3.27-1.22.65 1.65.24 2.86.12 3.16.77.84 1.23 1.91 1.23 3.21 0 4.58-2.79 5.58-5.44 5.88.43.37.81 1.1.81 2.22v3.24c0 .32.22.69.82.57A11.85 11.85 0 0 0 12 .45Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.4 1.5h17.2a1.9 1.9 0 0 1 1.9 1.9v17.2a1.9 1.9 0 0 1-1.9 1.9H3.4a1.9 1.9 0 0 1-1.9-1.9V3.4a1.9 1.9 0 0 1 1.9-1.9ZM4.6 9.4h3.2v10H4.6zM6.2 4.4a1.84 1.84 0 1 0 0 3.68 1.84 1.84 0 0 0 0-3.68Zm3.6 5h3v1.36h.05a3.34 3.34 0 0 1 3-1.64c3.18 0 3.78 2.1 3.78 4.83v5.45h-3.15v-4.84c0-1.16-.02-2.65-1.62-2.65-1.61 0-1.9 1.26-1.9 2.57v4.92H9.8z"/></symbol>
+    <symbol id="project" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.75"/><ellipse cx="12" cy="12" rx="4.3" ry="9.75"/><path d="M2.6 9h18.8m-18.8 6h18.8"/></symbol>
+    <symbol id="dataset" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8.25" ry="3.25"/><path d="M3.75 5.5v13c0 4.33 16.5 4.33 16.5 0v-13M3.75 12c0 4.33 16.5 4.33 16.5 0"/></symbol>
+    <symbol id="video" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></symbol>
+    <symbol id="cite" viewBox="0 0 24 24"><path d="M4 18c4-1.2 5-4.5 5-7V6H3v6h6m6 6c4-1.2 5-4.5 5-7V6h-6v6h6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+  </svg>
+
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="brand" href="#about" aria-label="Seungwoo Yoon, home"><img src="assets/mark.svg" alt="" width="45" height="40">SY</a>
+      <nav id="nav" aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#background">Background</a>
+      </nav>
+      <a class="cv" href="https://drive.google.com/file/d/1C-dKqI_6frXL0X2gQHRKSRW0FWQrji61/view?usp=drive_link" target="_blank" rel="noopener" aria-label="View curriculum vitae (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>CV</a>
+      <button class="menu-button" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <img class="spectrum" src="assets/hero.webp" alt="" width="2098" height="749" fetchpriority="high">
+      <div class="wrap intro">
+        <div class="identity">
+          <img class="portrait" src="assets/seungwoo.webp" alt="Seungwoo Yoon" width="148" height="148" fetchpriority="high">
+          <div class="person">
+            <h1 id="name">Seungwoo Yoon <span lang="ko">윤승우</span></h1>
+            <p class="position">M.S.–Ph.D. Student at <a href="https://www.postech.ac.kr/eng/">POSTECH</a></p>
+            <p class="advisor"><a href="https://www.shbaek.com/">Computational Imaging Group</a><br>Advised by <a href="https://www.shbaek.com/seung-hwan">Seung-Hwan Baek</a></p>
+          </div>
+        </div>
+        <p class="bio">I work on <strong>inverse design of meta-optics</strong> and <strong>computational imaging</strong>. I design metasurfaces and reconstruction algorithms together to build thin, lightweight cameras and displays.</p>
+        <div class="social">
+          <a href="mailto:ysw1110@postech.ac.kr"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email</a>
+          <a href="https://scholar.google.com/citations?user=KdoXLz0AAAAJ&amp;hl=en"><svg class="icon" aria-hidden="true"><use href="#scholar"/></svg>Google Scholar</a>
+          <a href="https://github.com/puostyoon"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/seungwoo-yoon-a75a8530b/"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+        </div>
+      </div>
+    </section>
+    <section id="research" class="wrap section" aria-labelledby="selected" aria-roledescription="carousel">
+      <div class="heading">
+        <h2 id="selected">Selected Research</h2>
+        <div class="carousel-controls" role="group" aria-label="Browse selected projects">
+          <button id="prev" class="round" aria-label="Previous project"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+          <div id="paging"></div>
+          <button id="next-project" class="round" aria-label="Next project"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="visual">
+          <div id="compare">
+            <div class="comparison" style="--split:46%">
+              <img class="ours" src="assets/print-butterfly-ours-reconstructed.webp" alt="Butterfly reconstructed with the de-occluding metalens">
+              <img class="base" src="assets/print-butterfly-broadband-reconstructed.webp" alt="Butterfly reconstructed with a broadband metalens, showing a fence">
+              <span class="tag left">Broadband</span><span class="tag right">Ours</span>
+              <div class="divider" aria-hidden="true"><span><svg class="icon" viewBox="0 0 24 24"><path d="m9 8-4 4 4 4m6-8 4 4-4 4"/></svg></span></div>
+              <input type="range" min="0" max="100" value="46" aria-label="Reveal the broadband reconstruction from the left" aria-describedby="scene-caption">
+            </div>
+            <img id="prototype" src="assets/prototype.webp" alt="Fabricated metalens camera with the aperture visible on its front" width="800" height="503" hidden>
+            <div class="under-image">
+              <div class="scene-buttons" role="group" aria-label="Experiment view">
+                <button aria-pressed="true" data-scene="fence">Fence</button>
+                <button aria-pressed="false" data-scene="dirt">Dirt</button>
+                <button aria-pressed="false" data-scene="camera">Prototype</button>
+              </div>
+              <button class="expand" aria-label="Expand experiment"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
+            </div>
+            <p class="sr" aria-live="polite" id="scene-caption">Reconstructed images of a printed butterfly through a fence.</p>
+          </div>
+          <button class="featured-image zoom" aria-label="Enlarge research figure" hidden><img alt=""></button>
+        </div>
+        <article id="spotlight" aria-live="polite" aria-atomic="true">
+          <div class="venue">Nature Communications · 2026</div>
+          <h3><a href="https://puostyoon.github.io/de-occluding-broadband-metalens-project-page/">De-occluding Broadband Metalens</a></h3>
+          <p>We designed a compact camera that suppresses nearby obstructions such as dust and fences in a single exposure.</p>
+        </article>
+      </div>
+      <details id="press">
+        <summary>Media coverage <span>9</span></summary>
+        <div lang="ko">
+          <a href="https://www.phmbc.co.kr/www/news/desk_news?idx=205156&amp;mode=view">포항MBC</a>
+          <a href="https://www.newsis.com/view/NISX20261027_0003842647">뉴시스</a>
+          <a href="https://www.news1.kr/local/daegu-gyeongbuk/6333062">뉴스1</a>
+          <a href="https://www.fnnews.com/news/202610271037212126">파이낸셜뉴스</a>
+          <a href="https://m.joongdo.co.kr/view.php?key=20261027010007989">중도일보</a>
+          <a href="https://www.kbmaeil.com/article/20261027500350">경북매일</a>
+          <a href="https://www.hidomin.com/news/articleView.html?idxno=726596">경북도민일보</a>
+          <a href="https://www.veritas-a.com/news/articleView.html?idxno=633575">베리타스알파</a>
+          <a href="https://m.kpinews.kr/amp/1065575971382551">KPI뉴스</a>
+        </div>
+      </details>
+    </section>
+    <section id="publications" class="wrap section" aria-labelledby="pub-title">
+      <div class="heading">
+        <h2 id="pub-title">Publications</h2>
+        <div class="filters" role="group" aria-label="Filter publications">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="meta" aria-pressed="false">Meta-optics</button>
+          <button data-filter="imaging" aria-pressed="false">Computational imaging</button>
+          <button data-filter="software" aria-pressed="false">Software</button>
+        </div>
+      </div>
+      <span class="sr" id="filter-status" role="status"></span>
+      <div id="works"></div>
+      <p class="legend">* Equal contribution</p>
+      <noscript><a href="https://scholar.google.com/citations?user=KdoXLz0AAAAJ">View my publications on Google Scholar</a></noscript>
+    </section>
+    <section id="background" aria-labelledby="education">
+      <div class="wrap section profile">
+        <div>
+          <h2 id="education">Education</h2>
+          <dl>
+            <div><dt>2024 – Present</dt><dd><strong>POSTECH</strong>Integrated M.S.–Ph.D. in Computer Science and Engineering</dd></div>
+            <div><dt>2020 – 2024</dt><dd><strong>POSTECH</strong>B.S. in Computer Science and Engineering<small>Summa cum laude · GPA 4.08/4.3</small></dd></div>
+          </dl>
+        </div>
+        <div>
+          <h2>Honors &amp; Awards</h2>
+          <dl>
+            <div><dt>2025</dt><dd>POSTECH Interdisciplinary Research Award</dd></div>
+            <div><dt>2024</dt><dd><span lang="ko">방승양</span> Graduate Fellowship</dd></div>
+            <div><dt>2022 – 2023</dt><dd>National Science &amp; Technology Scholarship</dd></div>
+            <div><dt>2021 – 2022</dt><dd>POSTECH Global Leadership Program<small>Fall 2021 and Spring 2022</small></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    <a class="signature" href="#about"><img src="assets/mark.svg" width="36" height="34" alt="">Seungwoo Yoon</a>
+    <a href="mailto:ysw1110@postech.ac.kr">ysw1110@postech.ac.kr</a>
+    <a href="#about">Back to top</a>
+  </div></footer>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="modal-top"><h3 id="viewer-title"></h3><button aria-label="Close dialog" class="round close" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div>
+    <div id="viewer-body"></div>
+  </dialog>
+</body>
+</html>
