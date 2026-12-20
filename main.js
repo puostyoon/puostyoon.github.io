@@ -71,6 +71,12 @@ dialog.addEventListener('click', e => {
       e.clientY < rect.top || e.clientY > rect.bottom)) dialog.close();
 });
 dialog.addEventListener('close', () => content.replaceChildren());
+$('#tennis').onclick = () => {
+  const photo = $('#tennis img').cloneNode();
+  photo.loading = 'eager';
+  photo.removeAttribute('height');
+  show('Yoo Namkyu Cup · Pohang, December 2026', photo);
+};
 $('.spectrum').onclick = () => {
   const illustration = $('.spectrum img').cloneNode();
   illustration.className = 'optical-art';

@@ -146,10 +146,19 @@ dd{color:#354154;line-height:1.52;letter-spacing:-.006em}
 dd strong{display:block;font-weight:650;color:var(--ink);margin-block:3px 2px}
 dd small{display:block;margin-top:4px}
 .distinction{display:block;text-wrap:pretty;font-size:.94rem;font-weight:615;color:var(--red);margin-top:6px}
+.distinction>span{white-space:nowrap}
+.rank{margin-left:.12em}
 #background{background:#faf8fa;border-top:1px solid var(--hair)}
 .profile{display:grid;grid-template-columns:32% 1fr;gap:5%}
 .profile dl{display:grid;gap:18px}
 .profile dl div{display:grid;grid-template-columns:135px 1fr;gap:16px}
+.leisure{align-items:center}
+.leisure h2{margin:0 0 14px}
+.leisure p{font-size:1.055rem;line-height:1.65;letter-spacing:-.007em;text-wrap:balance;color:#354154;max-width:29ch}
+.leisure figure{width:100%;max-width:558px;min-width:0;justify-self:center}
+.leisure .photo{display:block;width:100%;cursor:zoom-in;overflow:hidden;border-radius:10px}
+.leisure .photo img{width:100%;height:auto}
+.leisure figcaption{color:#536175;font-size:.89rem;letter-spacing:-.006em;line-height:1.55;margin-top:10px;text-wrap:balance}
 footer{background:#071124}
 footer .wrap{min-height:100px;gap:30px;justify-content:space-between;font-size:.92rem}
 footer a:not(.signature){color:#c6d3ec}
@@ -227,6 +236,9 @@ dialog::backdrop{background:#010916bf;backdrop-filter:blur(5px)}
  .overview h2,.profile h2{margin-bottom:17px}
  .overview section:first-child{border-top:1px solid var(--hair);padding-top:28px}
  .profile h2{margin:0}
+ .leisure h2{margin-bottom:9px}
+ .leisure p{font-size:1rem}
+ .leisure figure{max-width:none}
  h1{font-size:clamp(1.85rem,5.4vw,2.45rem)}
  .bio{max-width:92%;margin-top:24px}
  .social{gap:8px 23px}
