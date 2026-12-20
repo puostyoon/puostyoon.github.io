@@ -13,16 +13,6 @@ const publications = [
       Project: 'https://eschoi.com/learned-pi-lens/',
       Code: 'https://github.com/ches00/learned-pi-lens'
     },
-    bibtex: `@article{choi2026learned,
-  title = {Learned {$\\pi$} Metalens for Wide-Field-of-View Near-Infrared Imaging},
-  author = {Choi, Eunsue and Kim, Gyeongtae and Lee, Eunji and Yoon, Seungwoo and Jeong, Youngmo and Kim, Woohyeok and Choi, Minseok and Cho, Sunghyun and Rho, Junsuk and Baek, Seung-Hwan},
-  journal = {ACM Transactions on Graphics},
-  volume = {45},
-  number = {6},
-  articleno = {230},
-  year = {2026},
-  doi = {10.1145/3842569}
-}`,
     alt: 'A hand holds a tiny metalens beside a scanning electron micrograph of its nanopillars.'
   },
   {
@@ -36,13 +26,6 @@ const publications = [
     links: {
       Paper: 'https://doi.org/10.1002/adom.72066'
     },
-    bibtex: `@article{lee2026bilayer,
-  title = {Wide-Field-of-View {RGB}-Achromatic Bilayer Metalens for Compact Imaging Systems},
-  author = {Lee, Eunji and Heo, Hyeonsu and Moon, Seong-Won and Yoon, Seungwoo and Oh, Dongkyo and Baek, Seung-Hwan and Rho, Junsuk},
-  journal = {Advanced Optical Materials},
-  year = {2026},
-  doi = {10.1002/adom.72066}
-}`,
     alt: 'A bilayer metalens images colorful mushrooms alongside ray diagrams of coma and chromatic aberration in a single lens.'
   },
   {
@@ -59,15 +42,6 @@ const publications = [
       Code: 'https://github.com/puostyoon/de-occluding-broadband-metalens-public',
       Dataset: 'https://drive.google.com/drive/folders/1siNWBBHfKFFi4170p5rpSbTFk9WyrfSp?usp=sharing'
     },
-    bibtex: `@article{yoon2026deoccluding,
-  title = {De-occluding broadband metalens},
-  author = {Yoon, Seungwoo and Kang, Dohyun and Choi, Eunsue and Lee, Sohyun and Kim, Seoyeon and Choi, Minho and Heo, Hyeonsu and Shin, Dong-Ha and Kwak, Suha and Majumdar, Arka and Rho, Junsuk and Baek, Seung-Hwan},
-  journal = {Nature Communications},
-  volume = {17},
-  pages = {9808},
-  year = {2026},
-  doi = {10.1038/s41467-026-76606-0}
-}`,
     alt: 'A metalens and multiband filter suppress dark spots obscuring a distant pickup truck.'
   },
   {
@@ -81,16 +55,6 @@ const publications = [
     links: {
       Paper: 'https://doi.org/10.1021/acs.nanolett.6c00702'
     },
-    bibtex: `@article{heo2026tunable,
-  title = {Actively Tunable Metalens with Varying Fields of View},
-  author = {Heo, Hyeonsu and Choi, Minho and Kang, Hyunjung and Oh, Kwang-Suk and Yoon, Seungwoo and Kim, Young-Ki and Baek, Seung-Hwan and Majumdar, Arka and Rho, Junsuk},
-  journal = {Nano Letters},
-  volume = {26},
-  number = {28},
-  pages = {8995--9003},
-  year = {2026},
-  doi = {10.1021/acs.nanolett.6c00702}
-}`,
     alt: 'Two optical layouts illustrate field-of-view switching and scanning with liquid crystals and metasurfaces.'
   },
   {
@@ -105,13 +69,6 @@ const publications = [
       Project: 'https://shwbaek.github.io/pado/',
       Code: 'https://github.com/shwbaek/pado'
     },
-    bibtex: `@misc{pado2025,
-  title = {{PADO}: {PyTorch} Automatic Differentiable Optics},
-  author = {Baek, Seung-Hwan and Shin, Dong-Ha and Jeon, Yujin and Yoon, Seung-Woo and Choi, Eunsue and Ban, Gawoon and Kang, Hyunmo},
-  year = {2025},
-  howpublished = {GitHub repository},
-  url = {https://github.com/shwbaek/pado}
-}`,
     alt: 'The PADO logo depicts clouds above rows of ocean waves.'
   },
   {
@@ -127,14 +84,6 @@ const publications = [
       Project: 'https://shshin1210.github.io/DDSL/',
       Code: 'https://github.com/shshin1210/DDSL'
     },
-    bibtex: `@inproceedings{shin2025dense,
-  title = {Dense Dispersed Structured Light for Hyperspectral {3D} Imaging of Dynamic Scenes},
-  author = {Shin, Suhyun and Yoon, Seungwoo and Maeda, Ryota and Baek, Seung-Hwan},
-  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-  pages = {16589--16598},
-  year = {2025},
-  doi = {10.1109/CVPR52734.2025.01546}
-}`,
     alt: 'A projector illuminates a moving bouquet with spectrally dispersed patterns.'
   },
   {
@@ -151,16 +100,6 @@ const publications = [
       Code: 'https://github.com/Gawoon-Ban/DMDPS',
       Dataset: 'https://github.com/Gawoon-Ban/DMDPS-dataset'
     },
-    bibtex: `@misc{ban2025mobile,
-  title = {Differentiable Mobile Display Photometric Stereo},
-  author = {Ban, Gawoon and Kim, Hyeongjun and Choi, Seokjun and Yoon, Seungwoo and Baek, Seung-Hwan},
-  year = {2025},
-  eprint = {2502.05055},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.CV},
-  doi = {10.48550/arXiv.2502.05055},
-  url = {https://arxiv.org/abs/2502.05055}
-}`,
     alt: 'A phone lights a leaf with different color patterns to reconstruct its surface normal map.'
   },
   {
@@ -176,14 +115,6 @@ const publications = [
       Project: 'https://michaelcsj.github.io/DDPS/',
       Video: 'https://www.youtube.com/watch?v=kPPalgkBSww'
     },
-    bibtex: `@inproceedings{choi2024differentiable,
-  title = {Differentiable Display Photometric Stereo},
-  author = {Choi, Seokjun and Yoon, Seungwoo and Nam, Giljoo and Lee, Seungyong and Baek, Seung-Hwan},
-  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-  pages = {11831--11840},
-  year = {2024},
-  doi = {10.1109/CVPR52733.2024.01124}
-}`,
     alt: 'A curved monitor displays a multicolored pattern to illuminate a sculpted bust and flowers.'
   }
 ];

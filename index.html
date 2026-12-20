@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#040918">
+  <meta name="theme-color" content="#ffffff">
   <title>Seungwoo Yoon (윤승우) · Meta-optics &amp; Computational Imaging at POSTECH</title>
   <meta name="description" content="Seungwoo Yoon is an M.S.–Ph.D. student at POSTECH working on the inverse design of metasurfaces, computational cameras and displays. Explore research, publications and open-source software.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Seungwoo Yoon · POSTECH">
   <meta property="og:description" content="Meta-optics, computational imaging and displays. Research, publications and open-source projects.">
-  <meta property="og:image" content="https://puostyoon.github.io/assets/hero.webp">
+  <meta property="og:image" content="https://puostyoon.github.io/assets/metalens-4k.webp">
   <meta property="og:url" content="https://puostyoon.github.io/">
   <link rel="canonical" href="https://puostyoon.github.io/">
-  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="icon" type="image/png" href="assets/postech-cg.png">
   <link rel="preload" href="assets/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script src="publications.js" defer></script>
-  <script src="main.js?v=521647b" defer></script>
+  <link rel="stylesheet" href="style.css?v=aligned1">
+  <script src="publications.js?v=aligned1" defer></script>
+  <script src="main.js?v=aligned1" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -42,20 +42,19 @@
     <symbol id="project" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.75"/><ellipse cx="12" cy="12" rx="4.3" ry="9.75"/><path d="M2.6 9h18.8m-18.8 6h18.8"/></symbol>
     <symbol id="dataset" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8.25" ry="3.25"/><path d="M3.75 5.5v13c0 4.33 16.5 4.33 16.5 0v-13M3.75 12c0 4.33 16.5 4.33 16.5 0"/></symbol>
     <symbol id="video" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></symbol>
-    <symbol id="cite" viewBox="0 0 24 24"><path d="M4 18c4-1.2 5-4.5 5-7V6H3v6h6m6 6c4-1.2 5-4.5 5-7V6h-6v6h6"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
     <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
   </svg>
 
   <header class="mast">
     <div class="wrap bar">
-      <a class="brand" href="#about" aria-label="Seungwoo Yoon, home"><img src="assets/mark.svg" alt="" width="45" height="40">SY</a>
+      <a class="lab-mark" href="https://cg.postech.ac.kr/" aria-label="POSTECH Computer Graphics Lab"><img src="assets/postech-cg.png" alt="POSTECH Computer Graphics" width="932" height="228"></a>
+      <a class="brand" href="#about" aria-label="Seungwoo Yoon, home">SY</a>
       <nav id="nav" aria-label="Main">
         <a href="#about" aria-current="location">About</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
-        <a href="#background">Background</a>
+        <a href="#background">Honors</a>
       </nav>
       <a class="cv" href="https://drive.google.com/file/d/1C-dKqI_6frXL0X2gQHRKSRW0FWQrji61/view?usp=drive_link" target="_blank" rel="noopener" aria-label="View curriculum vitae (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg>CV</a>
       <button class="menu-button" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
@@ -63,8 +62,10 @@
   </header>
   <main>
     <section class="hero" aria-labelledby="name">
-      <img class="spectrum" src="assets/hero.webp" alt="" width="2098" height="749" fetchpriority="high">
       <div class="wrap intro">
+        <button type="button" class="spectrum" aria-label="Enlarge the metalens illustration" aria-haspopup="dialog">
+          <img src="assets/metalens-4k.webp" alt="Concentric rings of meta-atoms focus light onto a pixel array connected to a neural network." width="4096" height="3645" fetchpriority="high">
+        </button>
         <div class="identity">
           <img class="portrait" src="assets/seungwoo.webp" alt="Seungwoo Yoon" width="148" height="148" fetchpriority="high">
           <div class="person">
@@ -73,7 +74,7 @@
             <p class="advisor"><a href="https://www.shbaek.com/">Computational Imaging Group</a><br>Advised by <a href="https://www.shbaek.com/seung-hwan">Seung-Hwan Baek</a></p>
           </div>
         </div>
-        <p class="bio">I work on <strong>inverse design of meta-optics</strong> and <strong>computational imaging</strong>. I design metasurfaces and reconstruction algorithms together to build thin, lightweight cameras and displays.</p>
+        <p class="bio">My research focus is on <strong>Metaoptics inverse design</strong> and <strong>Computational Imaging</strong>.</p>
         <div class="social">
           <a href="mailto:ysw1110@postech.ac.kr"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email</a>
           <a href="https://scholar.google.com/citations?user=KdoXLz0AAAAJ&amp;hl=en"><svg class="icon" aria-hidden="true"><use href="#scholar"/></svg>Google Scholar</a>
@@ -82,48 +83,64 @@
         </div>
       </div>
     </section>
-    <section id="research" class="wrap section" aria-labelledby="selected" aria-roledescription="carousel">
+    <div class="wrap overview">
+      <section aria-labelledby="biography">
+        <h2 id="biography">About Me</h2>
+        <p>I am interested in bringing Metasurfaces and AI to commercial cameras and displays, enabling thin and lightweight devices with special functionalities. To this end, I model light with its diverse properties (e.g., diffraction, polarization, and spectrum), and jointly design the metasurfaces, optical hardware, and AI to improve the performance of the devices. I believe metasurfaces will be the key enabler in next-generation smartphone cameras, lightfield and holographic displays, and smart sensors.</p>
+        <p>I also aspire to define new research directions at the intersection of meta-optics, computer science, computational imaging, and computer graphics. My long-term goal is to contribute foundational work that opens a new research field.</p>
+      </section>
+      <section aria-labelledby="education">
+        <h2 id="education">Education</h2>
+        <dl class="degrees">
+          <div>
+            <dt>2024 – Present</dt>
+            <dd><strong>POSTECH</strong>Integrated M.S.–Ph.D. in Computer Science and Engineering</dd>
+          </div>
+          <div>
+            <dt>2020 – 2024</dt>
+            <dd><strong>POSTECH</strong>B.S. in Computer Science and Engineering
+              <small>Summa cum laude</small>
+              <span class="distinction">GPA 4.08/4.3<br>Ranked 2nd among 33 students who graduated that semester</span>
+            </dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+    <section id="research" class="wrap section" aria-labelledby="selected">
       <div class="heading">
         <h2 id="selected">Selected Research</h2>
-        <div class="carousel-controls" role="group" aria-label="Browse selected projects">
-          <button id="prev" class="round" aria-label="Previous project"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
-          <div id="paging"></div>
-          <button id="next-project" class="round" aria-label="Next project"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
-        </div>
       </div>
       <div class="feature">
         <div class="visual">
           <div id="compare">
-            <div class="comparison" style="--split:46%">
-              <img class="ours" src="assets/print-butterfly-ours-reconstructed.webp" alt="Butterfly reconstructed with the de-occluding metalens">
-              <img class="base" src="assets/print-butterfly-broadband-reconstructed.webp" alt="Butterfly reconstructed with a broadband metalens, showing a fence">
+            <div class="comparison" style="--split:50%">
+              <img class="ours" src="assets/dirt-ours.webp" alt="Toy seen through dirt with our de-occluding metalens">
+              <div class="base"><img src="assets/dirt-broadband.webp" alt="Toy seen through dirt with the broadband metalens"></div>
               <span class="tag left">Broadband</span><span class="tag right">Ours</span>
               <div class="divider" aria-hidden="true"><span><svg class="icon" viewBox="0 0 24 24"><path d="m9 8-4 4 4 4m6-8 4 4-4 4"/></svg></span></div>
-              <input type="range" min="0" max="100" value="46" aria-label="Reveal the broadband reconstruction from the left" aria-describedby="scene-caption">
+              <input type="range" min="0" max="100" value="50" aria-label="Reveal the broadband reconstruction from the left" aria-describedby="scene-caption">
             </div>
             <img id="prototype" src="assets/prototype.webp" alt="Fabricated metalens camera with the aperture visible on its front" width="800" height="503" hidden>
             <div class="under-image">
               <div class="scene-buttons" role="group" aria-label="Experiment view">
-                <button aria-pressed="true" data-scene="fence">Fence</button>
-                <button aria-pressed="false" data-scene="dirt">Dirt</button>
+                <button aria-pressed="true" data-scene="comparison">Comparison</button>
                 <button aria-pressed="false" data-scene="camera">Prototype</button>
               </div>
               <button class="expand" aria-label="Expand experiment"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
             </div>
-            <p class="sr" aria-live="polite" id="scene-caption">Reconstructed images of a printed butterfly through a fence.</p>
+            <p class="sr" aria-live="polite" id="scene-caption">Image comparison through a dirty window</p>
           </div>
-          <button class="featured-image zoom" aria-label="Enlarge research figure" hidden><img alt=""></button>
         </div>
         <article id="spotlight" aria-live="polite" aria-atomic="true">
           <div class="venue">Nature Communications · 2026</div>
           <h3><a href="https://puostyoon.github.io/de-occluding-broadband-metalens-project-page/">De-occluding Broadband Metalens</a></h3>
-          <p>We designed a compact camera that suppresses nearby obstructions such as dust and fences in a single exposure.</p>
+          <p class="description">Our compact metalens camera suppresses nearby obstructions while preserving the distant scene in a single broadband exposure.</p>
         </article>
       </div>
-      <details id="press">
+      <details id="press" class="press" open>
         <summary>Media coverage <span>9</span></summary>
         <div lang="ko">
-          <a href="https://www.phmbc.co.kr/www/news/desk_news?idx=205156&amp;mode=view">포항MBC</a>
+          <a href="https://www.phmbc.co.kr/www/news/desk_news?idx=205156&amp;search_type=title&amp;search_word=%EC%9E%A5%EC%95%A0%EB%AC%BC&amp;mode=view">포항MBC</a>
           <a href="https://www.newsis.com/view/NISX20261027_0003842647">뉴시스</a>
           <a href="https://www.news1.kr/local/daegu-gyeongbuk/6333062">뉴스1</a>
           <a href="https://www.fnnews.com/news/202610271037212126">파이낸셜뉴스</a>
@@ -150,29 +167,20 @@
       <p class="legend">* Equal contribution</p>
       <noscript><a href="https://scholar.google.com/citations?user=KdoXLz0AAAAJ">View my publications on Google Scholar</a></noscript>
     </section>
-    <section id="background" aria-labelledby="education">
+    <section id="background" aria-labelledby="awards">
       <div class="wrap section profile">
-        <div>
-          <h2 id="education">Education</h2>
-          <dl>
-            <div><dt>2024 – Present</dt><dd><strong>POSTECH</strong>Integrated M.S.–Ph.D. in Computer Science and Engineering</dd></div>
-            <div><dt>2020 – 2024</dt><dd><strong>POSTECH</strong>B.S. in Computer Science and Engineering<small>Summa cum laude · GPA 4.08/4.3</small></dd></div>
-          </dl>
-        </div>
-        <div>
-          <h2>Honors &amp; Awards</h2>
+          <h2 id="awards">Honors &amp; Awards</h2>
           <dl>
             <div><dt>2025</dt><dd>POSTECH Interdisciplinary Research Award</dd></div>
             <div><dt>2024</dt><dd><span lang="ko">방승양</span> Graduate Fellowship</dd></div>
             <div><dt>2022 – 2023</dt><dd>National Science &amp; Technology Scholarship</dd></div>
             <div><dt>2021 – 2022</dt><dd>POSTECH Global Leadership Program<small>Fall 2021 and Spring 2022</small></dd></div>
           </dl>
-        </div>
       </div>
     </section>
   </main>
   <footer><div class="wrap">
-    <a class="signature" href="#about"><img src="assets/mark.svg" width="36" height="34" alt="">Seungwoo Yoon</a>
+    <a class="signature" href="#about">Seungwoo Yoon</a>
     <a href="mailto:ysw1110@postech.ac.kr">ysw1110@postech.ac.kr</a>
     <a href="#about">Back to top</a>
   </div></footer>

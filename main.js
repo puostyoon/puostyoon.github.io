@@ -56,7 +56,7 @@ function activeLink() {
 window.addEventListener('scroll', activeLink, {passive:true});
 window.addEventListener('resize', activeLink);
 
-// Shared figure and citation viewer.
+// Shared figure viewer.
 const dialog = $('#viewer');
 const content = $('#viewer-body');
 function show(title, ...children) {
@@ -71,6 +71,14 @@ dialog.addEventListener('click', e => {
       e.clientY < rect.top || e.clientY > rect.bottom)) dialog.close();
 });
 dialog.addEventListener('close', () => content.replaceChildren());
+$('.spectrum').onclick = () => {
+  const illustration = $('.spectrum img').cloneNode();
+  illustration.className = 'optical-art';
+  const full = el('a','art-download','Download 4K WebP');
+  full.href = illustration.src;
+  full.download = 'Metalens-4K.webp';
+  show('Metalens and computational imaging', illustration, full);
+};
 function enlarge(button, work) {
   const img = $('img',button);
   img.src = assetURL(work.id);
@@ -82,26 +90,7 @@ function enlarge(button, work) {
     show(work.title, big);
   };
 }
-function cite(work) {
-  const pre = el('pre', '', work.bibtex);
-  const copy = el('button','copy','Copy BibTeX');
-  copy.setAttribute('aria-live','polite');
-  copy.onclick = async () => {
-    try {
-      await navigator.clipboard.writeText(work.bibtex);
-      copy.textContent = 'Copied';
-    } catch {
-      const range = document.createRange();
-      range.selectNodeContents(pre);
-      const s = getSelection();
-      s.removeAllRanges();
-      s.addRange(range);
-      copy.textContent = 'Selected. Press Ctrl+C or ⌘C to copy.';
-    }
-  };
-  show('BibTeX', pre, copy);
-}
-function resources(work, withCitation) {
+function resources(work) {
   const row = el('div','resources');
   for (const [label,url] of Object.entries(work.links)) {
     const link = el('a');
@@ -110,12 +99,6 @@ function resources(work, withCitation) {
     link.rel = 'noopener';
     link.append(icon(label === 'Code' ? 'github' : label.toLowerCase()),label);
     row.append(link);
-  }
-  if (withCitation && work.bibtex) {
-    const citation = el('button');
-    citation.append(icon('cite'),'BibTeX');
-    citation.onclick = () => cite(work);
-    row.append(citation);
   }
   return row;
 }
@@ -155,32 +138,20 @@ const comparison = $('.comparison');
 const updateSlider = prepareSlider(comparison);
 const sceneCaption = $('#scene-caption');
 const prototype = $('#prototype');
-const scenes = {
-  fence: {
-    caption:'Reconstructed images of a printed butterfly through a fence.',
-    base:'print-butterfly-broadband-reconstructed', ours:'print-butterfly-ours-reconstructed',
-    text:'Printed butterfly behind a fence'
-  },
-  dirt: {
-    caption:'Reconstructed images through a nearby dirt obstruction.',
-    base:'dirt-broadband', ours:'dirt-ours', text:'Toy viewed through dirt'
-  },
-  camera:{caption:'Fabricated metalens camera · 28 × 28 × 30 mm'}
-};
+const comparisonText = 'Drag the slider to compare the same scene captured with a conventional broadband metalens and our camera.';
+const sceneNote = el('p','description',comparisonText);
 function chooseScene(id) {
-  const scene = scenes[id];
+  const isPrototype = id === 'camera';
   $$('.scene-buttons button').forEach(b => b.setAttribute('aria-pressed',String(b.dataset.scene === id)));
-  sceneCaption.textContent = scene.caption;
-  comparison.hidden = id === 'camera';
-  prototype.hidden = !comparison.hidden;
-  if (comparison.hidden) return;
-  for (const side of ['base','ours']) {
-    const image = $('.' + side,comparison);
-    image.src = assetURL(scene[side]);
-    image.alt = scene.text + (side === 'base' ? ', broadband metalens' : ', de-occluding metalens');
-  }
-  $('input',comparison).value = 46;
-  updateSlider();
+  sceneCaption.textContent = isPrototype
+    ? 'Fabricated metalens camera · 28 × 28 × 30 mm'
+    : 'Image comparison through a dirty window';
+  comparison.hidden = isPrototype;
+  prototype.hidden = !isPrototype;
+  sceneNote.textContent = isPrototype
+    ? 'The prototype measures 28 × 28 × 30 mm. The metalens aperture is visible on the front of the camera.'
+    : comparisonText;
+  if (!isPrototype) updateSlider();
 }
 $$('.scene-buttons button').forEach(b => b.onclick = () => chooseScene(b.dataset.scene));
 $('.expand').onclick = () => {
@@ -204,49 +175,20 @@ window.addEventListener('resize', () => {
   if (current) prepareSlider(current);
 });
 
-// The order below sets the featured projects. Each id refers to publications.js.
-const featured = ['deoccluding','pi','bilayer'].map(id => publications.find(p => p.id === id));
+// The featured article and the full bibliography share a single set of links.
+const featured = publications.find(work => work.id === 'deoccluding');
 const press = $('#press');
-let selected = 0;
-function feature(index) {
-  selected = (index + featured.length) % featured.length;
-  const work = featured[selected];
-  const interactive = work.id === 'deoccluding';
-  $('#compare').hidden = !interactive;
-  const visual = $('.featured-image');
-  visual.hidden = interactive;
-  if (!interactive) enlarge(visual,work);
-  else updateSlider();
-  const shortList = work.authors.length <= 5 ? work.authors :
-    [...work.authors.slice(0,Math.max(2,work.authors.findIndex(n => n.startsWith('Seungwoo Yoon')) + 1)), 'et al.'];
-  const blurb = interactive
-    ? 'We used depth–wavelength symmetry to design a metalens and spectral filter that suppress nearby obstructions. A single shot reveals the scene behind a fence or a dirty window.'
-    : work.summary;
-  const byline = authors(shortList);
-  if (interactive) {
-    const mark = el('span','equal','* Co-first authors');
-    byline.append(mark);
-  }
-  $('#spotlight').replaceChildren(...heading(work),byline,el('p','description',blurb),resources(work,false));
-  if (interactive) $('#spotlight').append(press);
-  $$('#paging button').forEach((b,i) => b.setAttribute('aria-pressed',String(i===selected)));
-}
-featured.forEach((work,i) => {
-  const btn = el('button');
-  btn.setAttribute('aria-label','Show ' + work.title);
-  btn.title = work.title;
-  btn.onclick = () => feature(i);
-  $('#paging').append(btn);
-});
-$('#prev').onclick = () => feature(selected - 1);
-$('#next-project').onclick = () => feature(selected + 1);
-$('.carousel-controls').onkeydown = e => {
-  if (!['ArrowLeft','ArrowRight'].includes(e.key)) return;
-  e.preventDefault();
-  feature(selected + (e.key === 'ArrowLeft' ? -1 : 1));
-  $$('#paging button')[selected].focus();
-};
-feature(0);
+const byline = authors([...featured.authors.slice(0, 2), 'et al.']);
+byline.append(el('span','equal','* Co-first authors'));
+const question = el('p','description');
+question.append('How can a ', el('strong','','compact camera'), ' see past dirt on a window?');
+$('#spotlight').replaceChildren(
+  ...heading(featured), byline,
+  question,
+  el('p','description','We modeled how depth and wavelength affect the focus of a diffractive lens. Using this model, we designed a metalens and a spectral filter that suppress nearby obstructions while keeping the distant scene in focus.'),
+  sceneNote,
+  resources(featured), press
+);
 
 for (const work of publications) {
   const article = el('article','work');
@@ -258,7 +200,13 @@ for (const work of publications) {
   figure.append(thumbnail);
   enlarge(figure,work);
   const info = el('div');
-  info.append(...heading(work), authors(work.authors), el('p','description',work.summary), resources(work,true));
+  info.append(...heading(work), authors(work.authors), el('p','description',work.summary), resources(work));
+  if (work.id === featured.id) {
+    const coverage = press.cloneNode(true);
+    coverage.id = 'publication-press';
+    coverage.open = true;
+    info.append(coverage);
+  }
   article.append(figure,info);
   $('#works').append(article);
 }

@@ -10,13 +10,13 @@ Publish the root of the `main` branch with GitHub Pages. Keep the existing de-oc
 
 ## Editing
 
-- Update the introduction, affiliations, social links, CV, awards and press links in `index.html`. The CV button opens the document already linked from the original homepage.
-- Add a publication to the array in `publications.js` and put its thumbnail in `assets/<id>.webp`. Use a unique lowercase identifier. Use one or more space-separated topics from `meta`, `imaging` and `software`. The resource names used here are `Paper`, `Project`, `Code`, `Dataset` and `Video`. Each entry includes a citation and an accessible image description.
-- Set the featured research order in the `featured` array in `main.js`. The entry with ID `deoccluding` includes the interactive comparison, prototype and press coverage.
-- Adjust layout and colors in `style.css`. All fonts and visible images are served locally.
+- Update the biography, education, affiliations, social links, CV, awards and press links in `index.html`. The CV button opens the document already linked from the original homepage.
+- Add a publication to the array in `publications.js` and put its thumbnail in `assets/<id>.webp`. Use a unique lowercase identifier. Use one or more space-separated topics from `meta`, `imaging` and `software`. The resource names used here are `Paper`, `Project`, `Code`, `Dataset` and `Video`. Each entry includes an accessible image description.
+- Selected Research highlights `deoccluding`. The Comparison and Prototype views share a square frame. Edit the press list in `index.html` once. `main.js` shows the same links in Selected Research and Publications.
+- Adjust layout and colors in `style.css`. The `--red` variable sets the POSTECH accent on light backgrounds. All fonts and visible images are served locally.
 
 ## Media
 
-The portrait and publication thumbnails come from [the author's Google Sites homepage](https://sites.google.com/view/seungwoo-yoon/). The experimental reconstructions and camera photograph come from [De-occluding broadband metalens](https://puostyoon.github.io/de-occluding-broadband-metalens-project-page/). The comparison uses reconstructed images from two different metalenses, with the same crop on each side. Enlarge a comparison for the complete square images.
+The POSTECH Computer Graphics logo, portrait and publication thumbnails come from [the author's Google Sites homepage](https://sites.google.com/view/seungwoo-yoon/). The experimental reconstructions and camera photograph come from [De-occluding broadband metalens](https://puostyoon.github.io/de-occluding-broadband-metalens-project-page/). The slider aligns both 640 × 640 reconstructions by displaying their shared 628 × 628 area. The scale and translation in the stylesheet preserve the original files.
 
-The decorative banner is an AI-generated illustration of a diffractive lens. It does not depict a fabricated prototype or a measured optical field. Publication images belong to their respective authors and publishers. Inter is bundled under the [SIL Open Font License](assets/Inter-License.txt).
+The banner is a 4096 × 3645 Blender Cycles render. It models 2,039 individual meta-atoms in concentric rings, a 54 × 46 sensor, incident and converging wavefronts and a neural network. A blurred AI-assisted lighting pass adds a faint glow outside the patterned aperture and sensor. The structures are enlarged for clarity and the optical field is illustrative. Select the banner to enlarge it or download the full WebP. The Prototype view shows the actual camera. Publication images belong to their respective authors and publishers. Inter is bundled under the [SIL Open Font License](assets/Inter-License.txt).
