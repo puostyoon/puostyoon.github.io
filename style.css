@@ -19,19 +19,21 @@ svg{display:block}
 .wrap{max-width:1120px;width:calc(100% - 2 * var(--gutter));margin-inline:auto}
 .hero,footer{color:white;background:var(--navy)}
 .mast{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 1px 0 #19203618}
-.bar,nav,.brand,.cv,.social,.social a,.identity,.heading,.under-image,.scene-buttons,.filters,.resources,.resources>*,
+.bar,nav,.cv,.social,.social a,.identity,.heading,.under-image,.scene-buttons,.filters,.resources,.resources>*,
 footer .wrap,.signature,.modal-top{display:flex;align-items:center}
 .bar{height:var(--navH)}
-.lab-mark img{width:142px;height:auto}
-.brand{border-left:1px solid #c9c8ce;margin-left:18px;padding-left:18px;font-size:1.54rem;line-height:1.14;font-weight:700;letter-spacing:-.065em}
-nav{gap:clamp(1.6rem,3vw,2.8rem);height:100%;margin-left:auto}
+.affiliations{display:grid;grid-template-columns:minmax(0,26fr) minmax(0,28fr) minmax(0,30fr);align-items:center;gap:6.5%;width:min(46%,515px);min-width:0;margin-right:26px}
+.affiliations a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:4px}
+.affiliations a:hover{opacity:.78}
+.affiliations img{width:100%;height:auto}
+nav{flex:none;gap:clamp(1.6rem,3vw,2.8rem);height:100%;margin-left:auto}
 nav a,.cv{font-size:.94rem;font-weight:510;letter-spacing:-.012em;position:relative;color:var(--ink)}
 nav a{display:grid;align-content:center;height:100%}
 nav a::before{position:absolute;content:'';bottom:15px;left:0;right:0;height:2px;border-radius:2px;background:var(--red);transform:scaleX(0);transition:transform .2s}
 nav a[aria-current]::before{transform:scaleX(1)}
-nav a[aria-current],nav a:hover,.brand:hover{color:var(--red)}
+nav a[aria-current],nav a:hover{color:var(--red)}
 .hero a:hover,footer a:hover{color:var(--rose)}
-.cv{font-size:.9rem;gap:8px;line-height:1;margin-left:clamp(1.6rem,3vw,2.8rem);border:1px solid #d9b7c6;border-radius:9px;padding:10px 16px;color:var(--red)}
+.cv{flex:none;font-size:.9rem;gap:8px;line-height:1;margin-left:clamp(1.6rem,3vw,2.8rem);border:1px solid #d9b7c6;border-radius:9px;padding:10px 16px;color:var(--red)}
 .cv:hover{background:var(--red);color:#fff;border-color:var(--red)}
 .menu-button{display:none}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:#010316}
@@ -168,7 +170,9 @@ dialog::backdrop{background:#010916bf;backdrop-filter:blur(5px)}
 @media(max-width:1100px){
  :root{--gutter:5vw}
  .spectrum{width:51%;right:-5.5%}
- .lab-mark img{width:130px}
+ .affiliations{width:45%;gap:5%}
+ nav{gap:2.1vw}
+ .cv{margin-left:2.4vw}
  .bio{max-width:55%;font-size:1.06rem}
  .portrait{width:126px}
  .feature{gap:35px;grid-template-columns:40% 1fr}
@@ -180,8 +184,7 @@ dialog::backdrop{background:#010916bf;backdrop-filter:blur(5px)}
 @media(max-width:900px){
  .spectrum{width:48%;right:-6%}
  .bio{max-width:58%}
- .lab-mark img{width:114px}
- .brand{margin-left:12px;padding-left:12px;font-size:1.32rem}
+ .affiliations{width:44%;gap:4%;margin-right:16px}
  nav{gap:19px}
  .cv{margin-left:22px}
  .overview{grid-template-columns:1.3fr 1fr;gap:3.8%}
@@ -204,7 +207,8 @@ dialog::backdrop{background:#010916bf;backdrop-filter:blur(5px)}
 }
 @media(max-width:760px){
  :root{--navH:64px;--gutter:6vw}
- .lab-mark img{width:121px}
+ .affiliations{width:min(70%,421px);gap:5%}
+ .menu-button{flex:none}
  nav{display:none;position:absolute;top:100%;left:0;right:0;height:auto;background:#fff;box-shadow:0 12px 15px #00173526;padding:10px var(--gutter) 18px}
  nav.open{display:block}
  nav a{height:48px}
@@ -250,6 +254,11 @@ dialog::backdrop{background:#010916bf;backdrop-filter:blur(5px)}
 }
 @media(max-width:560px){
  .wrap{width:calc(100% - 40px)}
+ .wrap.bar{width:calc(100% - 28px)}
+ .affiliations{flex:1 1 auto;width:auto;gap:4%;margin-right:13px}
+ .cv{flex:none;padding:8px 6px;font-size:.8rem}
+ .cv .icon{display:none}
+ .menu-button{margin-left:2px;width:37px}
  .intro{padding-block:34px 12px}
  .spectrum{width:min(88%,300px);margin-top:6px}
  .degrees{grid-template-columns:1fr;gap:17px}
@@ -298,8 +307,6 @@ dialog::backdrop{background:#010916bf;backdrop-filter:blur(5px)}
 }
 @media(max-width:375px){
  .identity{gap:11px}
- .lab-mark img{width:101px}
- .brand{margin-left:9px;padding-left:9px}
  .menu-button{width:34px}
  .degrees div{grid-template-columns:1fr;gap:1px}
  .position,.advisor{font-size:.81rem}
